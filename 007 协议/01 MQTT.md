@@ -24,7 +24,7 @@
 
 ---
 
-# 2Topic 设计 + 通配符
+# 2 Topic 设计 + 通配符
 **① Topic 是层级结构，用 `/` 分隔**
 ```text
 home/room1/temperature
